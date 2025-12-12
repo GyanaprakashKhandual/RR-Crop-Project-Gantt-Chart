@@ -1,0 +1,922 @@
+{
+  "count": 42,
+  "tasks": [
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "692eed050a6f8bfcf16a8fcb",
+      "project": {
+        "_id": "692edf080a6f8bfcf16a8df2",
+        "projectName": "Caffetest",
+        "status": "active"
+      },
+      "taskName": "Test 1 Title 3",
+      "duration": 12,
+      "startDate": "2025-12-02T00:00:00.000Z",
+      "endDate": "2026-01-24T00:00:00.000Z",
+      "parentTask": null,
+      "createdAt": "2025-12-02T13:43:33.306Z",
+      "updatedAt": "2025-12-02T13:44:49.866Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6926d67957458f940c29baf8",
+      "project": {
+        "_id": "690dcb345aea6d5453f967f5",
+        "projectName": "Tecnova Project",
+        "status": "completed"
+      },
+      "taskName": "Considering",
+      "duration": 20,
+      "startDate": "2025-11-01T00:00:00.000Z",
+      "endDate": "2025-11-26T00:00:00.000Z",
+      "parentTask": {
+        "_id": "6925adbec50e577d682bd6b9",
+        "taskName": "Structure"
+      },
+      "createdAt": "2025-11-26T10:29:13.815Z",
+      "updatedAt": "2025-11-26T10:29:13.815Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6926d67957458f940c29bafa",
+      "project": {
+        "_id": "690dcb345aea6d5453f967f5",
+        "projectName": "Tecnova Project",
+        "status": "completed"
+      },
+      "taskName": "Considering",
+      "duration": 20,
+      "startDate": "2025-11-01T00:00:00.000Z",
+      "endDate": "2025-11-26T00:00:00.000Z",
+      "parentTask": {
+        "_id": "6925adbec50e577d682bd6b9",
+        "taskName": "Structure"
+      },
+      "createdAt": "2025-11-26T10:29:13.873Z",
+      "updatedAt": "2025-11-26T10:29:13.873Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6926d67a57458f940c29bb08",
+      "project": {
+        "_id": "690dcb345aea6d5453f967f5",
+        "projectName": "Tecnova Project",
+        "status": "completed"
+      },
+      "taskName": "Considering",
+      "duration": 20,
+      "startDate": "2025-11-01T00:00:00.000Z",
+      "endDate": "2025-11-26T00:00:00.000Z",
+      "parentTask": {
+        "_id": "6925adbec50e577d682bd6b9",
+        "taskName": "Structure"
+      },
+      "createdAt": "2025-11-26T10:29:14.532Z",
+      "updatedAt": "2025-11-26T10:29:14.532Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6926d6ec57458f940c29bb61",
+      "project": {
+        "_id": "6926d35157458f940c29babe",
+        "projectName": "Avidus Interactive",
+        "status": "planned"
+      },
+      "taskName": "Coding",
+      "duration": 545,
+      "startDate": "2025-11-01T00:00:00.000Z",
+      "endDate": "2025-11-20T00:00:00.000Z",
+      "parentTask": {
+        "_id": "6926d67857458f940c29baee",
+        "taskName": "Considering"
+      },
+      "createdAt": "2025-11-26T10:31:08.455Z",
+      "updatedAt": "2025-11-26T10:31:08.455Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6927e6b2ec8d3208a44097f1",
+      "project": {
+        "_id": "69141caa305f3608ca2b124c",
+        "projectName": "Harsh Airport",
+        "status": "active"
+      },
+      "taskName": "Paint 1.2",
+      "duration": 495,
+      "startDate": "2025-02-04T00:00:00.000Z",
+      "endDate": "2026-04-26T00:00:00.000Z",
+      "parentTask": {
+        "_id": "6925ae32c50e577d682bd6c4",
+        "taskName": "Paint 1"
+      },
+      "createdAt": "2025-11-27T05:50:42.977Z",
+      "updatedAt": "2025-11-27T05:50:42.977Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6927fc3ed7076cb83a9d6465",
+      "project": {
+        "_id": "69141caa305f3608ca2b124c",
+        "projectName": "Harsh Airport",
+        "status": "active"
+      },
+      "taskName": "Paint 1.2",
+      "duration": 495,
+      "startDate": "2025-02-04T00:00:00.000Z",
+      "endDate": "2026-04-26T00:00:00.000Z",
+      "parentTask": {
+        "_id": "6925ae32c50e577d682bd6c4",
+        "taskName": "Paint 1"
+      },
+      "createdAt": "2025-11-27T07:22:38.402Z",
+      "updatedAt": "2025-11-27T07:22:38.402Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6928317149383ad9acb6c775",
+      "project": {
+        "_id": "69141caa305f3608ca2b124c",
+        "projectName": "Harsh Airport",
+        "status": "active"
+      },
+      "taskName": "Paint 1.3",
+      "duration": 495,
+      "startDate": "2025-02-04T00:00:00.000Z",
+      "endDate": "2026-04-26T00:00:00.000Z",
+      "parentTask": {
+        "_id": "6925ae32c50e577d682bd6c4",
+        "taskName": "Paint 1"
+      },
+      "createdAt": "2025-11-27T11:09:37.242Z",
+      "updatedAt": "2025-11-27T11:09:37.242Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "692831f349383ad9acb6c77f",
+      "project": {
+        "_id": "69141caa305f3608ca2b124c",
+        "projectName": "Harsh Airport",
+        "status": "active"
+      },
+      "taskName": "Structure 1.1",
+      "duration": 495,
+      "startDate": "2025-02-04T00:00:00.000Z",
+      "endDate": "2026-04-26T00:00:00.000Z",
+      "parentTask": {
+        "_id": "6925adbec50e577d682bd6b9",
+        "taskName": "Structure"
+      },
+      "createdAt": "2025-11-27T11:11:47.449Z",
+      "updatedAt": "2025-11-27T11:11:47.449Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6928328249383ad9acb6c789",
+      "project": {
+        "_id": "69141caa305f3608ca2b124c",
+        "projectName": "Harsh Airport",
+        "status": "active"
+      },
+      "taskName": "Floor",
+      "duration": 495,
+      "startDate": "2025-02-04T00:00:00.000Z",
+      "endDate": "2026-04-26T00:00:00.000Z",
+      "parentTask": null,
+      "createdAt": "2025-11-27T11:14:10.356Z",
+      "updatedAt": "2025-11-27T11:14:10.356Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "692ec4c00a6f8bfcf16a8c5d",
+      "project": {
+        "_id": "692ec4550a6f8bfcf16a8c51",
+        "projectName": "RR-Corp",
+        "status": "active"
+      },
+      "taskName": "Create website",
+      "duration": 19,
+      "startDate": "2025-11-05T00:00:00.000Z",
+      "endDate": "2025-11-25T00:00:00.000Z",
+      "parentTask": null,
+      "createdAt": "2025-12-02T10:51:44.069Z",
+      "updatedAt": "2025-12-02T10:51:44.069Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6926d67857458f940c29baee",
+      "project": {
+        "_id": "690dcb345aea6d5453f967f5",
+        "projectName": "Tecnova Project",
+        "status": "completed"
+      },
+      "taskName": "Considering",
+      "duration": 20,
+      "startDate": "2025-11-01T00:00:00.000Z",
+      "endDate": "2025-11-26T00:00:00.000Z",
+      "parentTask": {
+        "_id": "6925adbec50e577d682bd6b9",
+        "taskName": "Structure"
+      },
+      "createdAt": "2025-11-26T10:29:12.873Z",
+      "updatedAt": "2025-11-26T10:29:12.873Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "_id": "6931389b32bcc00ad9b006cd",
+      "project": {
+        "_id": "69141caa305f3608ca2b124c",
+        "projectName": "Harsh Airport",
+        "status": "active"
+      },
+      "taskName": "Floor",
+      "duration": 495,
+      "startDate": "2025-02-04T00:00:00.000Z",
+      "endDate": "2026-04-26T00:00:00.000Z",
+      "status": "pending",
+      "parentTask": null,
+      "createdAt": "2025-12-04T07:30:35.338Z",
+      "updatedAt": "2025-12-04T07:30:35.338Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "_id": "693286bbc75561d61951abe1",
+      "project": {
+        "_id": "69141caa305f3608ca2b124c",
+        "projectName": "Harsh Airport",
+        "status": "active"
+      },
+      "taskName": "Floor",
+      "duration": 495,
+      "startDate": "2025-02-04T00:00:00.000Z",
+      "endDate": "2026-04-26T00:00:00.000Z",
+      "revisions": [
+        {
+          "revisedDate": "2026-04-26T00:00:00.000Z",
+          "revisionReason": "Initial revision",
+          "createdAt": "2025-12-05T07:16:11.835Z",
+          "updatedAt": "2025-12-05T07:16:11.835Z",
+          "_id": "693286bbc75561d61951abe2"
+        }
+      ],
+      "hasRevision": true,
+      "status": "revised",
+      "parentTask": null,
+      "createdAt": "2025-12-05T07:16:11.843Z",
+      "updatedAt": "2025-12-05T07:16:11.843Z",
+      "__v": 0
+    },
+    {
+      "_id": "69328711c75561d61951abea",
+      "project": {
+        "_id": "69141caa305f3608ca2b124c",
+        "projectName": "Harsh Airport",
+        "status": "active"
+      },
+      "taskName": "Floor",
+      "duration": 495,
+      "startDate": "2025-02-04T00:00:00.000Z",
+      "endDate": "2026-04-26T00:00:00.000Z",
+      "revisions": [
+        {
+          "revisedDate": "2026-04-26T00:00:00.000Z",
+          "revisionReason": "Initial revision",
+          "createdAt": "2025-12-05T07:17:37.649Z",
+          "updatedAt": "2025-12-05T07:17:37.649Z",
+          "_id": "69328711c75561d61951abeb"
+        }
+      ],
+      "hasRevision": true,
+      "status": "revised",
+      "parentTask": null,
+      "createdAt": "2025-12-05T07:17:37.658Z",
+      "updatedAt": "2025-12-05T07:17:37.658Z",
+      "__v": 0
+    },
+    {
+      "_id": "6932888dc75561d61951abf3",
+      "project": null,
+      "taskName": "Floor 1",
+      "duration": 495,
+      "startDate": "2025-02-04T00:00:00.000Z",
+      "endDate": "2026-04-26T00:00:00.000Z",
+      "revisions": [
+        {
+          "revisedDate": "2026-04-26T00:00:00.000Z",
+          "revisionReason": "Initial bug",
+          "createdAt": "2025-12-05T07:23:57.151Z",
+          "updatedAt": "2025-12-05T07:23:57.151Z",
+          "_id": "6932888dc75561d61951abf4"
+        }
+      ],
+      "hasRevision": true,
+      "status": "revised",
+      "parentTask": null,
+      "createdAt": "2025-12-05T07:23:57.154Z",
+      "updatedAt": "2025-12-05T07:23:57.154Z",
+      "__v": 0
+    },
+    {
+      "_id": "69328904c75561d61951abfa",
+      "project": {
+        "_id": "692d2c351e81549c9a371295",
+        "projectName": "Chatbot",
+        "status": "planned"
+      },
+      "taskName": "Floor 1",
+      "duration": 495,
+      "startDate": "2025-02-04T00:00:00.000Z",
+      "endDate": "2026-04-26T00:00:00.000Z",
+      "revisions": [
+        {
+          "revisedDate": "2026-04-26T00:00:00.000Z",
+          "revisionReason": "Initial bug",
+          "createdAt": "2025-12-05T07:25:56.962Z",
+          "updatedAt": "2025-12-05T07:25:56.962Z",
+          "_id": "69328904c75561d61951abfb"
+        }
+      ],
+      "hasRevision": true,
+      "status": "revised",
+      "parentTask": null,
+      "createdAt": "2025-12-05T07:25:56.965Z",
+      "updatedAt": "2025-12-05T07:25:56.965Z",
+      "__v": 0
+    },
+    {
+      "_id": "69328940c75561d61951ac01",
+      "project": null,
+      "taskName": "Floor 1.1",
+      "duration": 495,
+      "startDate": "2025-02-04T00:00:00.000Z",
+      "endDate": "2026-04-26T00:00:00.000Z",
+      "revisions": [
+        {
+          "revisedDate": "2026-04-26T00:00:00.000Z",
+          "revisionReason": "Initial bug",
+          "createdAt": "2025-12-05T07:26:56.560Z",
+          "updatedAt": "2025-12-05T07:26:56.560Z",
+          "_id": "69328940c75561d61951ac02"
+        }
+      ],
+      "hasRevision": true,
+      "status": "revised",
+      "parentTask": null,
+      "createdAt": "2025-12-05T07:26:56.561Z",
+      "updatedAt": "2025-12-05T07:26:56.561Z",
+      "__v": 0
+    },
+    {
+      "_id": "69328971c75561d61951ac0a",
+      "project": null,
+      "taskName": "Floor 1.1",
+      "duration": 495,
+      "startDate": "2025-02-04T00:00:00.000Z",
+      "endDate": "2026-04-26T00:00:00.000Z",
+      "revisions": [
+        {
+          "revisedDate": "2026-04-26T00:00:00.000Z",
+          "revisionReason": "Initial bug",
+          "createdAt": "2025-12-05T07:27:45.567Z",
+          "updatedAt": "2025-12-05T07:27:45.567Z",
+          "_id": "69328971c75561d61951ac0b"
+        }
+      ],
+      "hasRevision": true,
+      "status": "revised",
+      "parentTask": null,
+      "createdAt": "2025-12-05T07:27:45.570Z",
+      "updatedAt": "2025-12-05T07:27:45.570Z",
+      "__v": 0
+    },
+    {
+      "_id": "6932898bc75561d61951ac11",
+      "project": {
+        "_id": "692d2c351e81549c9a371295",
+        "projectName": "Chatbot",
+        "status": "planned"
+      },
+      "taskName": "Floor 1.1",
+      "duration": 495,
+      "startDate": "2025-02-04T00:00:00.000Z",
+      "endDate": "2026-04-26T00:00:00.000Z",
+      "revisions": [
+        {
+          "revisedDate": "2026-04-26T00:00:00.000Z",
+          "revisionReason": "Initial bug",
+          "createdAt": "2025-12-05T07:28:11.672Z",
+          "updatedAt": "2025-12-05T07:28:11.672Z",
+          "_id": "6932898bc75561d61951ac12"
+        }
+      ],
+      "hasRevision": true,
+      "status": "revised",
+      "parentTask": null,
+      "createdAt": "2025-12-05T07:28:11.673Z",
+      "updatedAt": "2025-12-05T07:28:11.673Z",
+      "__v": 0
+    },
+    {
+      "_id": "693626573b49744d8f08bf47",
+      "project": {
+        "_id": "691430a719fd0606062ab692",
+        "projectName": "Website Build",
+        "status": "active"
+      },
+      "taskName": "Mukul K",
+      "duration": 2343,
+      "startDate": "2025-12-10T00:00:00.000Z",
+      "endDate": "2025-12-11T00:00:00.000Z",
+      "hasRevision": false,
+      "status": "revised",
+      "parentTask": {
+        "_id": "692ec4c00a6f8bfcf16a8c5d",
+        "taskName": "Create website"
+      },
+      "revisions": [],
+      "createdAt": "2025-12-08T01:13:59.219Z",
+      "updatedAt": "2025-12-08T01:13:59.219Z",
+      "__v": 0
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6925ab2c2230ff6566bed1ba",
+      "project": null,
+      "taskName": "URBAN LEAGUE dk",
+      "duration": 495,
+      "startDate": "2025-03-03T00:00:00.000Z",
+      "endDate": "2026-09-26T00:00:00.000Z",
+      "parentTask": {
+        "_id": "6925ab0c2230ff6566bed1af",
+        "taskName": "URBAN LEAGUE harsgar"
+      },
+      "createdAt": "2025-11-25T13:12:12.232Z",
+      "updatedAt": "2025-11-25T13:12:12.232Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "parentTask": null,
+      "_id": "6912c7d42666a62865ce4673",
+      "project": {
+        "_id": "690dcb345aea6d5453f967f5",
+        "projectName": "Tecnova Project",
+        "status": "completed"
+      },
+      "title": "Work Flow",
+      "description": "Complete foundation and basement structure",
+      "startDate": "2025-01-01T00:00:00.000Z",
+      "endDate": "2025-03-31T00:00:00.000Z",
+      "status": "pending",
+      "createdAt": "2025-11-11T05:21:24.206Z",
+      "updatedAt": "2025-11-11T05:21:24.206Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "parentTask": null,
+      "_id": "6912ea4f32d8292265eebaaa",
+      "project": {
+        "_id": "690dcb345aea6d5453f967f5",
+        "projectName": "Tecnova Project",
+        "status": "completed"
+      },
+      "title": "Work Flow",
+      "description": "Complete foundation and basement structure",
+      "startDate": "2025-01-01T00:00:00.000Z",
+      "endDate": "2025-03-31T00:00:00.000Z",
+      "status": "pending",
+      "createdAt": "2025-11-11T07:48:31.978Z",
+      "updatedAt": "2025-11-11T07:48:31.978Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "parentTask": null,
+      "_id": "691bf262c5cfe7cfa6795d57",
+      "project": {
+        "_id": "690dcb345aea6d5453f967f5",
+        "projectName": "Tecnova Project",
+        "status": "completed"
+      },
+      "title": "Foundation Work - Updated",
+      "description": "Complete foundation and basement structure",
+      "startDate": "2025-01-01T00:00:00.000Z",
+      "endDate": "2025-04-25T00:00:00.000Z",
+      "status": "in-progress",
+      "createdAt": "2025-11-18T04:13:22.741Z",
+      "updatedAt": "2025-11-18T04:15:39.337Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "parentTask": null,
+      "_id": "6925948517cf264297000e2f",
+      "project": {
+        "_id": "690dcb345aea6d5453f967f5",
+        "projectName": "Tecnova Project",
+        "status": "completed"
+      },
+      "title": "Work Flow",
+      "description": "Complete foundation and basement structure",
+      "startDate": "2025-01-01T00:00:00.000Z",
+      "endDate": "2025-03-31T00:00:00.000Z",
+      "status": "pending",
+      "createdAt": "2025-11-25T11:35:33.690Z",
+      "updatedAt": "2025-11-25T11:35:33.690Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "parentTask": null,
+      "_id": "69259c4884945f0004ad8e48",
+      "project": {
+        "_id": "690dcb345aea6d5453f967f5",
+        "projectName": "Tecnova Project",
+        "status": "completed"
+      },
+      "title": "Work Flow",
+      "description": "Complete foundation and basement structure",
+      "startDate": "2025-01-01T00:00:00.000Z",
+      "endDate": "2025-03-31T00:00:00.000Z",
+      "status": "pending",
+      "createdAt": "2025-11-25T12:08:40.665Z",
+      "updatedAt": "2025-11-25T12:08:40.665Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "_id": "6925a8ef10f7e3783ab599aa",
+      "project": {
+        "_id": "690dcb345aea6d5453f967f5",
+        "projectName": "Tecnova Project",
+        "status": "completed"
+      },
+      "taskName": "URBAN LEAGUE",
+      "description": "",
+      "duration": 495,
+      "startDate": "2025-03-03T00:00:00.000Z",
+      "endDate": "2026-07-11T00:00:00.000Z",
+      "status": "in-progress",
+      "progress": 25,
+      "parentTask": null,
+      "dependencies": [],
+      "priority": "high",
+      "assignedTo": "Construction Team A",
+      "taskOrder": 0,
+      "createdAt": "2025-11-25T13:02:39.984Z",
+      "updatedAt": "2025-11-25T13:02:39.984Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "_id": "6925a98710f7e3783ab599ae",
+      "project": {
+        "_id": "690dcb345aea6d5453f967f5",
+        "projectName": "Tecnova Project",
+        "status": "completed"
+      },
+      "taskName": "URBAN LEAGUE sub task",
+      "description": "",
+      "duration": 495,
+      "startDate": "2025-03-03T00:00:00.000Z",
+      "endDate": "2026-07-11T00:00:00.000Z",
+      "status": "in-progress",
+      "progress": 25,
+      "parentTask": {
+        "_id": "6925a8ef10f7e3783ab599aa",
+        "taskName": "URBAN LEAGUE"
+      },
+      "dependencies": [],
+      "priority": "high",
+      "assignedTo": "Construction Team A",
+      "taskOrder": 0,
+      "createdAt": "2025-11-25T13:05:11.409Z",
+      "updatedAt": "2025-11-25T13:05:11.409Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6925ab012230ff6566bed1aa",
+      "project": {
+        "_id": "690dcb345aea6d5453f967f5",
+        "projectName": "Tecnova Project",
+        "status": "completed"
+      },
+      "taskName": "URBAN LEAGUE",
+      "duration": 495,
+      "startDate": "2025-03-03T00:00:00.000Z",
+      "endDate": "2026-09-26T00:00:00.000Z",
+      "parentTask": null,
+      "createdAt": "2025-11-25T13:11:29.139Z",
+      "updatedAt": "2025-11-26T10:29:42.509Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6925ab0c2230ff6566bed1af",
+      "project": null,
+      "taskName": "URBAN LEAGUE harsgar",
+      "duration": 495,
+      "startDate": "2025-03-03T00:00:00.000Z",
+      "endDate": "2026-09-26T00:00:00.000Z",
+      "parentTask": null,
+      "createdAt": "2025-11-25T13:11:40.646Z",
+      "updatedAt": "2025-11-25T13:11:40.646Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6925ab212230ff6566bed1b4",
+      "project": null,
+      "taskName": "URBAN LEAGUE surenrra",
+      "duration": 495,
+      "startDate": "2025-03-03T00:00:00.000Z",
+      "endDate": "2026-09-26T00:00:00.000Z",
+      "parentTask": {
+        "_id": "6925ab0c2230ff6566bed1af",
+        "taskName": "URBAN LEAGUE harsgar"
+      },
+      "createdAt": "2025-11-25T13:12:01.076Z",
+      "updatedAt": "2025-11-25T13:12:01.076Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "parentTask": null,
+      "_id": "6912c42a2666a62865ce4671",
+      "project": {
+        "_id": "690dcb345aea6d5453f967f5",
+        "projectName": "Tecnova Project",
+        "status": "completed"
+      },
+      "title": "Foundation Work",
+      "description": "Complete foundation and basement structure",
+      "startDate": "2025-01-01T00:00:00.000Z",
+      "endDate": "2025-03-31T00:00:00.000Z",
+      "status": "pending",
+      "createdAt": "2025-11-11T05:05:46.571Z",
+      "updatedAt": "2025-11-11T05:05:46.571Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6925ab382230ff6566bed1c0",
+      "project": null,
+      "taskName": "URBAN LEAGUE sk",
+      "duration": 495,
+      "startDate": "2025-03-03T00:00:00.000Z",
+      "endDate": "2026-09-26T00:00:00.000Z",
+      "parentTask": {
+        "_id": "6925ab2c2230ff6566bed1ba",
+        "taskName": "URBAN LEAGUE dk"
+      },
+      "createdAt": "2025-11-25T13:12:24.107Z",
+      "updatedAt": "2025-11-25T13:12:24.107Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6925abf3a087e129602a52ae",
+      "project": {
+        "_id": "690dcb345aea6d5453f967f5",
+        "projectName": "Tecnova Project",
+        "status": "completed"
+      },
+      "taskName": "URBAN LEAGUE test level 2",
+      "duration": 495,
+      "startDate": "2025-03-03T00:00:00.000Z",
+      "endDate": "2026-09-26T00:00:00.000Z",
+      "parentTask": null,
+      "createdAt": "2025-11-25T13:15:31.532Z",
+      "updatedAt": "2025-11-25T13:15:31.532Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6925ac02a087e129602a52b4",
+      "project": {
+        "_id": "690dcb345aea6d5453f967f5",
+        "projectName": "Tecnova Project",
+        "status": "completed"
+      },
+      "taskName": "URBAN LEAGUE test level 3",
+      "duration": 495,
+      "startDate": "2025-03-03T00:00:00.000Z",
+      "endDate": "2026-09-26T00:00:00.000Z",
+      "parentTask": {
+        "_id": "6925abf3a087e129602a52ae",
+        "taskName": "URBAN LEAGUE test level 2"
+      },
+      "createdAt": "2025-11-25T13:15:46.696Z",
+      "updatedAt": "2025-11-25T13:15:46.696Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6925ac08a087e129602a52ba",
+      "project": {
+        "_id": "690dcb345aea6d5453f967f5",
+        "projectName": "Tecnova Project",
+        "status": "completed"
+      },
+      "taskName": "URBAN LEAGUE test level 3.1",
+      "duration": 495,
+      "startDate": "2025-03-03T00:00:00.000Z",
+      "endDate": "2026-09-26T00:00:00.000Z",
+      "parentTask": {
+        "_id": "6925abf3a087e129602a52ae",
+        "taskName": "URBAN LEAGUE test level 2"
+      },
+      "createdAt": "2025-11-25T13:15:52.274Z",
+      "updatedAt": "2025-11-25T13:15:52.274Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6925adbec50e577d682bd6b9",
+      "project": {
+        "_id": "69141caa305f3608ca2b124c",
+        "projectName": "Harsh Airport",
+        "status": "active"
+      },
+      "taskName": "Structure",
+      "duration": 495,
+      "startDate": "2025-02-04T00:00:00.000Z",
+      "endDate": "2026-04-26T00:00:00.000Z",
+      "parentTask": null,
+      "createdAt": "2025-11-25T13:23:10.334Z",
+      "updatedAt": "2025-11-25T13:23:10.334Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6925ae0cc50e577d682bd6bf",
+      "project": {
+        "_id": "69141caa305f3608ca2b124c",
+        "projectName": "Harsh Airport",
+        "status": "active"
+      },
+      "taskName": "Paint",
+      "duration": 495,
+      "startDate": "2025-02-04T00:00:00.000Z",
+      "endDate": "2026-04-26T00:00:00.000Z",
+      "parentTask": null,
+      "createdAt": "2025-11-25T13:24:28.208Z",
+      "updatedAt": "2025-11-25T13:24:28.208Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6925ae32c50e577d682bd6c4",
+      "project": {
+        "_id": "69141caa305f3608ca2b124c",
+        "projectName": "Harsh Airport",
+        "status": "active"
+      },
+      "taskName": "Paint 1",
+      "duration": 495,
+      "startDate": "2025-02-04T00:00:00.000Z",
+      "endDate": "2026-04-26T00:00:00.000Z",
+      "parentTask": {
+        "_id": "6925ae0cc50e577d682bd6bf",
+        "taskName": "Paint"
+      },
+      "createdAt": "2025-11-25T13:25:06.258Z",
+      "updatedAt": "2025-11-25T13:25:06.258Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "hasRevision": false,
+      "status": "pending",
+      "_id": "6925ae68c50e577d682bd6ca",
+      "project": {
+        "_id": "69141caa305f3608ca2b124c",
+        "projectName": "Harsh Airport",
+        "status": "active"
+      },
+      "taskName": "Paint 1.2",
+      "duration": 495,
+      "startDate": "2025-02-04T00:00:00.000Z",
+      "endDate": "2026-04-26T00:00:00.000Z",
+      "parentTask": {
+        "_id": "6925ae32c50e577d682bd6c4",
+        "taskName": "Paint 1"
+      },
+      "createdAt": "2025-11-25T13:26:00.946Z",
+      "updatedAt": "2025-11-25T13:26:00.946Z",
+      "__v": 0,
+      "revisions": []
+    },
+    {
+      "_id": "6926d67857458f940c29baec",
+      "project": {
+        "_id": "690dcb345aea6d5453f967f5",
+        "projectName": "Tecnova Project",
+        "status": "completed"
+      },
+      "taskName": "Considering",
+      "duration": 20,
+      "startDate": "2025-11-01T00:00:00.000Z",
+      "endDate": "2025-11-26T00:00:00.000Z",
+      "parentTask": {
+        "_id": "6925adbec50e577d682bd6b9",
+        "taskName": "Structure"
+      },
+      "createdAt": "2025-11-26T10:29:12.810Z",
+      "updatedAt": "2025-12-08T01:34:58.579Z",
+      "__v": 0,
+      "hasRevision": true,
+      "revisions": [
+        {
+          "revisedDate": "2025-12-08T00:00:00.000Z",
+          "revisionReason": "fdws",
+          "_id": "69362b423b49744d8f08bf59",
+          "createdAt": "2025-12-08T01:34:58.595Z",
+          "updatedAt": "2025-12-08T01:34:58.595Z"
+        },
+        {
+          "revisedDate": "2025-12-10T00:00:00.000Z",
+          "revisionReason": "ds",
+          "_id": "69362b423b49744d8f08bf5a",
+          "createdAt": "2025-12-08T01:34:58.595Z",
+          "updatedAt": "2025-12-08T01:34:58.595Z"
+        }
+      ],
+      "status": "revised"
+    }
+  ],
+  "revisionSummary": {
+    "totalTasks": 42,
+    "revisedTasks": 8,
+    "pendingTasks": 30,
+    "completedTasks": 0,
+    "revisedTasksCount": 9
+  }
+}
