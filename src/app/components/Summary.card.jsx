@@ -1,4 +1,4 @@
-'use client'
+"use client";
 import { motion } from "framer-motion";
 import AssignmentIcon from "@mui/icons-material/Assignment";
 import AutorenewIcon from "@mui/icons-material/Autorenew";
@@ -56,14 +56,18 @@ export default function SummaryCards({ summary }) {
             style={{ border: `1px solid ${card.border}` }}
           >
             <div
-              className="flex-shrink-0 w-10 h-10 rounded-lg flex items-center justify-center"
+              className="shrink-0 w-10 h-10 rounded-lg flex items-center justify-center"
               style={{ background: card.iconBg }}
             >
               <Icon style={{ color: card.color, fontSize: 20 }} />
             </div>
             <div>
-              <div className="text-2xl font-bold text-black leading-none">{value}</div>
-              <div className="text-xs text-gray-500 mt-0.5 font-medium">{card.label}</div>
+              <div className="text-2xl font-bold text-black leading-none">
+                {value}
+              </div>
+              <div className="text-xs text-gray-500 mt-0.5 font-medium">
+                {card.label}
+              </div>
             </div>
           </motion.div>
         );

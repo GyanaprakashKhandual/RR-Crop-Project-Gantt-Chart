@@ -1,7 +1,7 @@
 'use client'
 import { useState, useEffect, useMemo } from "react";
-import { tasksData } from "../data/tasks";
-import { buildTaskHierarchy, getDateRange, getMonthsBetween, getUniqueValues } from "../utils/ganttUtils";
+import { tasksData } from "../utils/Task";
+import { buildTaskHierarchy, getDateRange, getMonthsBetween, getUniqueValues } from "../utils/Utils";
 
 export function useGanttData() {
     const [collapsedRows, setCollapsedRows] = useState(new Set());

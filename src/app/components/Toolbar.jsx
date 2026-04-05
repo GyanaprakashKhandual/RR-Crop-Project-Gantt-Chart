@@ -1,4 +1,4 @@
-'use client'
+"use client";
 import { useState, useRef, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import InputBase from "@mui/material/InputBase";
@@ -10,23 +10,31 @@ import FilterListIcon from "@mui/icons-material/FilterList";
 import UnfoldLessIcon from "@mui/icons-material/UnfoldLess";
 import UnfoldMoreIcon from "@mui/icons-material/UnfoldMore";
 import ClearIcon from "@mui/icons-material/Clear";
-import { STATUS_CONFIG } from "../utils/ganttUtils";
+import { STATUS_CONFIG } from "../utils/Utils";
 
 function FilterPanel({ title, options, selected, onChange, onClose }) {
   const [search, setSearch] = useState("");
   const ref = useRef(null);
 
   useEffect(() => {
-    const handler = (e) => { if (ref.current && !ref.current.contains(e.target)) onClose(); };
+    const handler = (e) => {
+      if (ref.current && !ref.current.contains(e.target)) onClose();
+    };
     document.addEventListener("mousedown", handler);
     return () => document.removeEventListener("mousedown", handler);
   }, [onClose]);
 
-  const filtered = options.filter((o) => o.toLowerCase().includes(search.toLowerCase()));
+  const filtered = options.filter((o) =>
+    o.toLowerCase().includes(search.toLowerCase()),
+  );
   const allSelected = selected.length === options.length && options.length > 0;
 
   const toggle = (val) => {
-    onChange(selected.includes(val) ? selected.filter((v) => v !== val) : [...selected, val]);
+    onChange(
+      selected.includes(val)
+        ? selected.filter((v) => v !== val)
+        : [...selected, val],
+    );
   };
 
   return (
@@ -57,22 +65,37 @@ function FilterPanel({ title, options, selected, onChange, onClose }) {
             checked={allSelected}
             indeterminate={selected.length > 0 && !allSelected}
             onChange={() => onChange(allSelected ? [] : options)}
-            sx={{ padding: 0, color: "#D1D5DB", "&.Mui-checked": { color: "#111827" }, "&.MuiCheckbox-indeterminate": { color: "#111827" } }}
+            sx={{
+              padding: 0,
+              color: "#D1D5DB",
+              "&.Mui-checked": { color: "#111827" },
+              "&.MuiCheckbox-indeterminate": { color: "#111827" },
+            }}
           />
           <span className="text-sm font-semibold text-black">Select All</span>
         </label>
         {filtered.map((val) => (
-          <label key={val} className="flex items-center gap-2 px-2 py-1.5 hover:bg-gray-50 rounded-lg cursor-pointer">
+          <label
+            key={val}
+            className="flex items-center gap-2 px-2 py-1.5 hover:bg-gray-50 rounded-lg cursor-pointer"
+          >
             <Checkbox
               size="small"
               checked={selected.includes(val)}
               onChange={() => toggle(val)}
-              sx={{ padding: 0, color: "#D1D5DB", "&.Mui-checked": { color: "#111827" } }}
+              sx={{
+                padding: 0,
+                color: "#D1D5DB",
+                "&.Mui-checked": { color: "#111827" },
+              }}
             />
             {title === "Status" ? (
               <span
                 className="text-xs px-2 py-0.5 rounded-full font-medium"
-                style={{ background: STATUS_CONFIG[val]?.bg, color: STATUS_CONFIG[val]?.text }}
+                style={{
+                  background: STATUS_CONFIG[val]?.bg,
+                  color: STATUS_CONFIG[val]?.text,
+                }}
               >
                 {STATUS_CONFIG[val]?.label || val}
               </span>
@@ -82,7 +105,9 @@ function FilterPanel({ title, options, selected, onChange, onClose }) {
           </label>
         ))}
         {filtered.length === 0 && (
-          <div className="text-sm text-gray-400 text-center py-4">No results</div>
+          <div className="text-sm text-gray-400 text-center py-4">
+            No results
+          </div>
         )}
       </div>
       {selected.length > 0 && (
@@ -120,7 +145,7 @@ export default function Toolbar({
 
   return (
     <div className="flex flex-wrap items-center gap-2 mb-4">
-      <div className="flex items-center gap-2 bg-white border border-gray-200 rounded-xl px-3 py-2 flex-1 min-w-[200px] max-w-sm">
+      <div className="flex items-center gap-2 bg-white border border-gray-200 rounded-xl px-3 py-2 flex-1 min-w-50 max-w-sm">
         <SearchIcon style={{ fontSize: 18, color: "#9CA3AF" }} />
         <input
           value={searchQuery}

@@ -1,9 +1,9 @@
 "use client";
 import { useState, useRef, useCallback } from "react";
-import { flattenTasks } from "../utils/ganttUtils";
-import TaskRow, { FIXED_COLS_WIDTH } from "./TaskRow";
-import TaskTooltip from "./TaskTooltip";
-import { MONTH_WIDTH } from "./GanttTimeline";
+import { flattenTasks } from "../utils/Utils";
+import TaskRow, { FIXED_COLS_WIDTH } from "./Task.row";
+import TaskTooltip from "./Task.tooltip";
+import { MONTH_WIDTH } from "./Gantt.timeline";
 
 const MONTHS_SHORT = [
   "Jan",
@@ -63,19 +63,19 @@ export default function GanttTable({
         <div style={{ minWidth: FIXED_COLS_WIDTH + 200 + totalTimelineWidth }}>
           <div className="flex sticky top-0 z-10 bg-black text-white">
             <div
-              className="flex-shrink-0 flex items-center px-4 py-3 border-r border-gray-700 font-semibold text-sm"
+              className="shrink-0 flex items-center px-4 py-3 border-r border-gray-700 font-semibold text-sm"
               style={{ width: FIXED_COLS_WIDTH }}
             >
               Task Name
             </div>
             <div
-              className="flex-shrink-0 hidden sm:flex items-center px-3 py-3 border-r border-gray-700 font-semibold text-sm"
+              className="shrink-0 hidden sm:flex items-center px-3 py-3 border-r border-gray-700 font-semibold text-sm"
               style={{ width: 120 }}
             >
               Status
             </div>
             <div
-              className="flex-shrink-0 hidden md:flex items-center px-3 py-3 border-r border-gray-700 font-semibold text-sm"
+              className="shrink-0 hidden md:flex items-center px-3 py-3 border-r border-gray-700 font-semibold text-sm"
               style={{ width: 80 }}
             >
               Days
@@ -88,7 +88,7 @@ export default function GanttTable({
                 {groupedMonths.map((group) => (
                   <div
                     key={group.year}
-                    className="flex-shrink-0 px-3 py-1 text-xs font-bold text-gray-300 border-r border-gray-700"
+                    className="shrink-0 px-3 py-1 text-xs font-bold text-gray-300 border-r border-gray-700"
                     style={{ width: group.months.length * MONTH_WIDTH }}
                   >
                     {group.year}
@@ -99,7 +99,7 @@ export default function GanttTable({
                 {months.map((m, i) => (
                   <div
                     key={`${m.year}-${m.month}`}
-                    className="flex-shrink-0 flex items-center justify-center py-1.5 text-xs font-medium text-gray-300 border-r border-gray-700"
+                    className="shrink-0 flex items-center justify-center py-1.5 text-xs font-medium text-gray-300 border-r border-gray-700"
                     style={{ width: MONTH_WIDTH }}
                   >
                     {m.label}

@@ -1,13 +1,25 @@
-'use client'
+"use client";
 import { motion } from "framer-motion";
-import { calculateBarPosition, STATUS_CONFIG } from "../utils/ganttUtils";
+import { calculateBarPosition, STATUS_CONFIG } from "../utils/Utils";
 import Tooltip from "@mui/material/Tooltip";
 
 const MONTH_WIDTH = 80;
 
-export default function GanttTimeline({ task, months, minDate, maxDate, onBarClick, isHovered }) {
+export default function GanttTimeline({
+  task,
+  months,
+  minDate,
+  maxDate,
+  onBarClick,
+  isHovered,
+}) {
   const totalWidth = months.length * MONTH_WIDTH;
-  const { left, width } = calculateBarPosition(task.startDate, task.endDate, minDate, maxDate);
+  const { left, width } = calculateBarPosition(
+    task.startDate,
+    task.endDate,
+    minDate,
+    maxDate,
+  );
   const status = task.status || "pending";
   const statusCfg = STATUS_CONFIG[status] || STATUS_CONFIG.pending;
 
@@ -32,7 +44,9 @@ export default function GanttTimeline({ task, months, minDate, maxDate, onBarCli
         placement="top"
         arrow
         slotProps={{
-          tooltip: { style: { fontSize: "12px", background: "#111827", borderRadius: 8 } },
+          tooltip: {
+            style: { fontSize: "12px", background: "#111827", borderRadius: 8 },
+          },
           arrow: { style: { color: "#111827" } },
         }}
       >
